@@ -31,7 +31,7 @@
     silence(video);
     window.setTimeout(function () {
       var ttsIsPlaying = document.querySelector('button[aria-label="Sitisha"]');
-      var signIsEnabled = document.querySelector('button[aria-label="Lugha ya ishara"][aria-pressed="true"]');
+      var signIsEnabled = document.querySelector('button[aria-label="Lugha ya alama"][aria-pressed="true"]');
       if (ttsIsPlaying && signIsEnabled && video.paused && !video.ended) {
         video.play().catch(function () {});
       }
